@@ -1,0 +1,3 @@
+# Evo System runs on the Python standard library alone.
+# openpyxl is optional: it adds Excel (.xlsx) export and auto-saving.
+openpyxl>=3.1

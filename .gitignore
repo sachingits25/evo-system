@@ -1,0 +1,11 @@
+# your event data never goes to git
+data/
+*.xlsx
+*.broken-*
+tunnel.log
+tools/*.exe
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
