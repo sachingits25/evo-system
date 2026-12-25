@@ -4,7 +4,7 @@ Thanks for helping. Evo System aims to stay **simple to run** (one Python file t
 
 ## Set up
 ```
-git clone https://github.com/<you>/evo-system
+git clone https://github.com/sachingits25/evo-system
 cd evo-system
 python server.py              # or py server.py on Windows
 python -m unittest discover tests

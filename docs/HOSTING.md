@@ -56,7 +56,7 @@ Any host that runs a Dockerfile works. Set the environment variables above, moun
 
 ### Plain Python on a Linux server
 ```
-git clone https://github.com/<you>/evo-system && cd evo-system
+git clone https://github.com/sachingits25/evo-system && cd evo-system
 python3 -m pip install --user openpyxl
 EVO_TRUST_LOCAL=0 EVO_PIN=246810 EVO_ADMIN_PIN=97531086 python3 server.py
 ```
