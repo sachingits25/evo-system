@@ -11,7 +11,7 @@ Pick the option that fits your event. All of them use the same app and the same 
 ---
 
 ## 1. One laptop + Wi-Fi (no internet)
-1. Install Python 3.9 or newer ([python.org](https://www.python.org/downloads/); on Windows tick **Add python.exe to PATH**).
+1. Install Python 3.10 or newer ([python.org](https://www.python.org/downloads/); on Windows tick **Add python.exe to PATH**).
 2. Double-click `START.bat` (Windows) or run `./start.sh` (macOS/Linux).
 3. Connect every phone to the **same Wi-Fi** as the laptop and open the `http://192.168.x.x:8765` address the window shows.
 4. If phones cannot connect: allow Python through the firewall when Windows asks (choose **Private networks**), and make sure the Wi-Fi is not a "guest" network that isolates devices. A phone hotspot from the organiser's phone works well too.

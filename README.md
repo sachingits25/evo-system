@@ -64,7 +64,7 @@ Change PINs in **Menu → Devices and PINs** (this also signs out every other de
 | <img src="docs/screenshots/fest.png" width="300" alt="College fest template"> | <img src="docs/screenshots/edit.png" width="300" alt="Editing the layout"> | <img src="docs/screenshots/hackathon.png" width="300" alt="Hackathon template"> |
 
 ## How it is built
-- **`server.py`**: a small web server using only the Python standard library (3.9+). PIN sign-in with rate limiting, HttpOnly SameSite cookies, a strict Content Security Policy, safe atomic saves, backups, Excel auto-save.
+- **`server.py`**: a small web server using only the Python standard library (3.10+). PIN sign-in with rate limiting, HttpOnly SameSite cookies, a strict Content Security Policy, safe atomic saves, backups, Excel auto-save.
 - **`evo_core.py`**: the event document and every change ("op") that can be made to it. Browsers never upload the whole event; they send small ops such as "set this cell", and every op is checked and size-limited. A failed op changes nothing, and a retried op (bad Wi-Fi) is never applied twice.
 - **`evo_templates.py`**: the starting templates. **`evo_excel.py`**: Excel and CSV export, with protection against spreadsheet formula injection.
 - **`web/`**: the app. Plain HTML, CSS and JavaScript with no frameworks and nothing loaded from the internet. All text is inserted as text, never as HTML.
